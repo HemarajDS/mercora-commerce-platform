@@ -1,4 +1,5 @@
 import { ArrowRight, Boxes, ChartColumn, ShieldCheck, Truck } from 'lucide-react'
+import { Link } from 'react-router-dom'
 
 const highlights = [
   {
@@ -39,19 +40,19 @@ export function HomePage() {
               </p>
             </div>
             <div className="flex flex-col gap-4 sm:flex-row">
-              <a
-                href="/admin"
+              <Link
+                to="/products"
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-pine px-6 py-3 text-sm font-semibold text-cloud shadow-soft transition hover:bg-ink"
               >
-                Explore admin workspace
+                Shop the storefront
                 <ArrowRight size={16} />
-              </a>
-              <a
-                href="/dealer"
+              </Link>
+              <Link
+                to="/admin"
                 className="inline-flex items-center justify-center rounded-full border border-ink/15 bg-white/70 px-6 py-3 text-sm font-semibold text-ink transition hover:bg-white"
               >
-                Open dealer portal
-              </a>
+                Explore admin workspace
+              </Link>
             </div>
           </div>
 
@@ -61,7 +62,7 @@ export function HomePage() {
               <div className="grid gap-4 sm:grid-cols-2">
                 <article className="rounded-3xl bg-ink px-5 py-6 text-cloud">
                   <p className="text-sm uppercase tracking-[0.2em] text-cloud/55">Revenue</p>
-                  <p className="mt-4 font-display text-4xl">₹24.8L</p>
+                  <p className="mt-4 font-display text-4xl">Rs 24.8L</p>
                   <p className="mt-2 text-sm text-cloud/70">Quarter-to-date order value across retail and dealer channels</p>
                 </article>
                 <article className="rounded-3xl bg-sand px-5 py-6 text-ink">
